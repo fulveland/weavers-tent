@@ -104,59 +104,22 @@
       <section id="festivals" class="festivals">
         <h2 class="label ruled">Festivals</h2>
         <!--
-          One <article class="festival"> per festival, once it's confirmed.
-          Ways to join are written for each festival, since every one is set up differently.
-          Copy this template, fill it in, and take it out of the comment:
-
-        <article class="festival">
-          <h3>Festival name</h3>
-          <p class="festival-when">Town, AB · Dates</p>
-          <p>A sentence or two about the tent at this festival (the theme, what we're weaving together).</p>
-          <h4>Ways to join</h4>
-          <ul>
-            <li><b>Opening circle</b> Day and time. Where all three of us welcome you to the tent.</li>
-            <li><b>Drop in</b> Open hours, come and go as you like. No experience needed.</li>
-          </ul>
-        </article>
+          Coming up: one <li> per festival, linking to its own page in source/festivals/.
+          To add one, copy a festival page folder (e.g. source/festivals/earth-daughters-2027),
+          rename it, change the words, and add a line here.
+          When a festival has passed, move its line down to Past festivals and link it to its journal entry.
         -->
         <h3 class="past-label">Coming up</h3>
-
-        <article class="festival">
-          <h3><a href="https://www.earthdaughtersfestival.com">Earth Daughters</a></h3>
-          <!-- Dates from earthdaughtersfestival.com, 2 Dec 2026 (their page is unclear on the exact days, check again closer to the time) -->
-          <p class="festival-when">June 18–20, 2027 · Golden, British Columbia</p>
-          <p>We return to Earth Daughters with the tent open through the whole weekend. Together we will weave a baby bassinet in willow and a baby blanket on the loom, with stories and lullabies around the theme of birth.</p>
-          <h4>Ways to join</h4>
-          <ul>
-            <li><b>Opening circle</b> A 60 to 90 minute welcome on the main schedule, where all three of us open the tent with story, willow and loom, and share what the weekend will hold.</li>
-            <li><b>Drop in</b> Come and go during open hours. Add your hands to the bassinet or the blanket, listen to a story, or learn a lullaby. No experience needed.</li>
-          </ul>
-        </article>
-
-        <article class="festival">
-          <h3><a href="https://www.reclaimingevolution.com">Reclaiming Evolution</a></h3>
-          <!-- Dates from reclaimingevolution.com, 2 Dec 2026 -->
-          <p class="festival-when">July 29 – August 2, 2027 · Central Alberta</p>
-          <p>A festival for men, women, children and youth. Through the weekend we will weave a baby bassinet in willow and a baby blanket on the loom, with stories and songs on the theme of birth, honouring the roles of both men and women in welcoming new life.</p>
-          <h4>Ways to join</h4>
-          <ul>
-            <li><b>Opening circle</b> A 60 to 90 minute welcome where story greets you at the tent, the loom and the willow, and we share what the weekend will hold.</li>
-            <li><b>Drop in</b> Come and go through the day. Learn to weave willow or thread, hear stories of birth, learn lullabies for little ones, or share a story of your own. No experience needed.</li>
-          </ul>
-        </article>
-
-        <article class="festival">
-          <h3>Remembering the Village</h3>
-          <!-- TODO: confirm dates and place -->
-          <p class="festival-when">2027 · Dates to come</p>
-          <p>A weekend for families, living outdoors and remembering old ways of being. The tent will be a place for children, youth, adults and elders to weave side by side.</p>
-          <h4>Ways to join</h4>
-          <ul>
-            <li><b>Deeper sessions</b> Set times to dive into willow, the loom, or story and song.</li>
-            <li><b>Kids’ craft and song</b> Weaving and singing for the youngest weavers.</li>
-            <li><b>Drop in</b> Our tent is open for you to come and go through the weekend.</li>
-          </ul>
-        </article>
+        <ul class="past-festivals">
+          <li>
+            <a href="/festivals/earth-daughters-2027/"><b>Earth Daughters</b></a>
+            <span>June 18–20, 2027 · Golden, British Columbia</span>
+          </li>
+          <li>
+            <a href="/festivals/reclaiming-evolution-2027/"><b>Reclaiming Evolution</b></a>
+            <span>July 29 – August 2, 2027 · Central Alberta</span>
+          </li>
+        </ul>
 
         <h3 class="past-label">Past festivals</h3>
         <ul class="past-festivals">
@@ -172,33 +135,6 @@
         </ul>
       </section>
     </main>
-
-    <section id="explore" class="explore">
-      <h2 class="display">Explore &amp;<br />Participate</h2>
-      <div class="explore-links">
-        <a href="#making">
-          <!-- INCLUDE: slath-icon -->
-          <b>The Project</b><i>See what we’re creating</i>
-        </a>
-        <!-- TODO: link these three once their pages exist -->
-        <div>
-          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="9" width="28" height="22" rx="3" /><path d="M17 15v10l8-5z" /></svg>
-          <b>Short Guides</b><i>Try a technique</i>
-        </div>
-        <div>
-          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 29V9l17-3v20" /><circle cx="11" cy="29" r="4" /><circle cx="28" cy="26" r="4" /></svg>
-          <b>Songs</b><i>A few for our gatherings</i>
-        </div>
-        <div>
-          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10c-4-3-10-3-15-1v22c5-2 11-2 15 1 4-3 10-3 15-1V9c-5-2-11-2-15 1zM20 10v22" /></svg>
-          <b>Stories</b><i>Listen or read</i>
-        </div>
-        <a href="#festivals">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6L4 32h32zM20 6v26M14 32l6-10 6 10" /></svg>
-          <b>Festivals</b><i>Find us at upcoming events</i>
-        </a>
-      </div>
-    </section>
 
     <!-- INCLUDE: site-footer -->
   </body>
