@@ -291,3 +291,6 @@ footer a { color: var(--linen) }
 .song-words p, .story-text p { font: 500 1.3em / 1.55 var(--serif) }
 .guide-closing { border-bottom: 0 }
 @media (min-width: 621px) { .page-guides .guide-cards:has(> :nth-child(3)) { max-width: 60em } }
+.festival-more-links { text-align: center; margin-top: 1em; font-size: 0.9em }
+.festival-more-links a { color: var(--bark) }
+.festival-guides > p.festival-more-links { margin-top: 1.2em }
