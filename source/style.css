@@ -233,3 +233,5 @@ footer a { color: var(--linen) }
 
 /* Journal links land with a little space above the entry */
 .entry { scroll-margin-top: 1.5em }
+.festival h3 a { color: inherit; text-decoration-color: var(--willow); text-underline-offset: 0.2em }
+.festival h3 a:hover { color: var(--clay) }
