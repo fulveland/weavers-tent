@@ -1,0 +1,11 @@
+node_modules
+public
+package-lock.json
+docs
+CLAUDE.md
+.DS_Store
+
+# Claude working files, never part of the website
+Claude outputs/
+.claude/
+.fuse_hidden*

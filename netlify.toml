@@ -1,0 +1,7 @@
+# Netlify reads this file automatically when it builds the site.
+[build]
+  command = "npx cake build"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
