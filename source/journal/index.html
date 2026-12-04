@@ -25,26 +25,112 @@
 
       <!-- Newest entry first. Copy an <article class="entry"> to add one. -->
 
-      <article class="entry" id="earth-daughters-2026">
-        <p class="entry-meta">Earth Daughters · June 18–22, 2026 · Golden, British Columbia</p>
-        <h2>The Vessels That Carry Us</h2>
-        <p>Among the mountains and meadow grasses, we began weaving a vessel for the end of a life.</p>
-        <p>A casket of willow.</p>
-        <p>Throughout the gathering, women and children came and went from the tent. Some stayed to weave, some to listen, some to sing. Small willow vessels took shape alongside the larger one. Hands worked on braided handles. The weaving grew.</p>
-        <p>There is something profound about making a vessel for someone we may never know. To give our time, our hands and our attention to the care of another.</p>
-        <p>And there, in the long days of the summer solstice, we found ourselves working with willow, grief, and the vessels that carry us.</p>
-        <!-- TODO: add a photo from Earth Daughters -->
+      <!-- Earth Daughters 2026: one continuous editorial grid, same system as Remembering the Village (.rvg).
+           Each item sits at style="grid-area: row-start / col-start / row-end / col-end". Dashed .rvg-ph boxes are blank placeholders for photos we don't have yet.
+           Photos: Freyja's shoot, docs/available-photos -->
+      <article class="entry rv" id="earth-daughters-2026">
+        <header class="rv-head">
+          <p class="entry-meta">Earth Daughters · June 18–22, 2026 · Golden, British Columbia</p>
+          <h2>The Vessels That Carry Us</h2>
+        </header>
+
+        <div class="rvg">
+          <!-- At the heart of basketry -->
+          <figure style="grid-area: 1 / 1 / 11 / 9">
+            <img src="/images/ed-g-aspen-hands.webp" alt="Hands in knit sleeves weaving willow rods into the rim of a large willow vessel" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-panel" style="grid-area: 8 / 7 / 12 / 13">
+            <p class="rv-lead">At the heart of basketry is the act of creating vessels that hold, protect and carry.</p>
+          </div>
+
+          <!-- The tent among the mountains -->
+          <div class="rvg-ph" style="grid-area: 15 / 1 / 24 / 8; --ph: 3 / 2" aria-hidden="true"></div><!-- placeholder: the weaving tent at Earth Daughters -->
+          <figure class="rvg-over" style="grid-area: 18 / 7 / 29 / 11">
+            <img src="/images/ed-g-meadow-far.webp" alt="Mountains and cloud above a meadow and pond, small figures carrying woven willow through the grass" loading="lazy" />
+          </figure>
+          <div class="rvg-text" style="grid-area: 25 / 1 / 29 / 6">
+            <p class="rv-mid">Among the mountains and meadow grasses, we held an open weaving tent throughout the festival weekend.</p>
+          </div>
+
+          <!-- Women and children came and went -->
+          <figure style="grid-area: 32 / 4 / 43 / 13">
+            <img src="/images/ed-g-circle.webp" alt="A circle of weavers seated on the forest floor around a long willow weaving, birch trunks behind them" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-gen" style="grid-area: 32 / 1 / 43 / 4">
+            <p class="rv-mid">Women and children came and went. Some stayed to weave, some to listen, some to sing.</p>
+          </div>
+
+          <!-- Braided handles and the fairy village -->
+          <div class="rvg-ph" style="grid-area: 46 / 1 / 55 / 5; --ph: 4 / 5" aria-hidden="true"></div><!-- placeholder: hands braiding handles -->
+          <div class="rvg-ph rvg-over" style="grid-area: 49 / 4 / 57 / 10; --ph: 3 / 2" aria-hidden="true"></div><!-- placeholder: small willow creations, the fairy village -->
+          <div class="rvg-text rvg-gen" style="grid-area: 46 / 10 / 57 / 13">
+            <p class="rv-mid">Hands braided handles. Many asked for a little willow to take away for their own creations.</p>
+            <p class="rv-whisper">We heard whispers of a fairy village being woven by tiny hands.</p>
+          </div>
+
+          <!-- The casket -->
+          <div class="rvg-text" style="grid-area: 60 / 9 / 65 / 13">
+            <p class="rv-mid">Together we wove a willow casket. It was both practical and contemplative work, a way to learn large-scale willow weaving while reflecting on life, death and connection.</p>
+          </div>
+          <figure style="grid-area: 60 / 1 / 70 / 8">
+            <img src="/images/ed-g-overhead.webp" alt="Looking down on many hands resting on the woven willow in the grass" loading="lazy" />
+          </figure>
+          <figure class="rvg-over rvg-wide-only" style="grid-area: 66 / 8 / 76 / 12">
+            <img src="/images/ed-g-carry-close.webp" alt="Women in white and hats lifting the finished willow vessel above their heads" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-panel" style="grid-area: 68 / 2 / 72 / 8">
+            <p class="entry-close">As the casket took shape, so too did a space in which we could gather, share and be held.</p>
+          </div>
+        </div>
       </article>
 
-      <article class="entry" id="remembering-the-village">
-        <!-- TODO: date and place, e.g. <p class="entry-meta">Month, Year · Place</p> -->
-        <h2>Remembering the Village</h2>
-        <p>For a weekend, families came together to live beneath the open sky, to remember old ways of making, learning and being together.</p>
-        <p>We brought willow, a loom, stories and songs. Through a series of offerings, we invited children, youth and adults to explore the old crafts and the knowledge held within them.</p>
-        <p>There is a different rhythm to learning when generations gather. When knowledge passes from hand to hand, when the young learn alongside their elders, and when we make time for the things that once belonged to the everyday life of a village.</p>
-        <p>Perhaps remembering the village is as much an act of imagination as it is an act of remembrance.</p>
-        <p class="entry-close">Not simply remembering what once was, but exploring what might be again.</p>
-        <!-- TODO: add a photo -->
+      <!-- Remembering the Village: one continuous editorial grid (12 columns, rows tied to column width).
+           Each item sits at style="grid-area: row-start / col-start / row-end / col-end", so edges line up across the whole piece and overlaps fall on shared grid lines.
+           Order: the gathering → the children → the crafts → the village together. Photos: Michelle (docs/available-photos/michelle) and Freyja (docs/available-photos/freyja) -->
+      <article class="entry rv" id="remembering-the-village">
+        <header class="rv-head">
+          <p class="entry-meta">Remembering the Village · August 15–17, 2025 · Pigeon Lake, Alberta</p>
+          <h2>Remembering the Village</h2>
+          <p class="rv-sub">Photographs shared by Michelle</p>
+          <p class="rv-link"><a href="https://www.instagram.com/rememberingvillage/" target="_blank" rel="noopener">Remembering the Village on Instagram</a></p>
+        </header>
+
+        <div class="rvg">
+          <figure style="grid-area: 1 / 1 / 11 / 9; --pos: 50% 40%">
+            <img src="/images/rtv-g-storytelling.webp" alt="Michelle telling a story under the tent, leaning toward listeners seated on blankets" loading="lazy" />
+          </figure>
+          <figure class="rvg-over rvg-wide-only" style="grid-area: 6 / 8 / 12 / 13">
+            <img src="/images/rtv-g-loom-hands.webp" alt="Hands weaving purple and green yarn on a small frame loom, a wooden stick lifting the warp" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-panel" style="grid-area: 9 / 2 / 13 / 8">
+            <p class="rv-lead">For a weekend each summer, families gather on the land to practise how we are in one another’s company.</p>
+          </div>
+          <figure style="grid-area: 15 / 7 / 23 / 13">
+            <img src="/images/rtv25-families.webp" alt="A man weaves a willow frame outside the tents while a family with a young child looks on" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-body" style="grid-area: 15 / 1 / 23 / 6">
+            <p>Remembering the Village is a land-based, heart-centred gathering for people of all ages. Meals are shared, and so is the work. Children help raise the tents and serve the meals, elders sit close, and each person chooses their own way through the days: drum building, hide tanning, story, song and basket weaving among them.</p>
+            <p class="rvg-craft">Each of us brought our own craft, in sessions open to every age.</p>
+          </div>
+          <figure style="grid-area: 25 / 1 / 35 / 8; --pos: 50% 18%">
+            <img src="/images/rtv25-kids-cattail.webp" alt="A little girl sits in the grass weaving cattail among women in camp chairs under the tent" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-quote" style="grid-area: 25 / 9 / 35 / 13">
+            <p>Kids aren’t meant to be separate. They are meant to be present.</p>
+          </div>
+          <figure style="grid-area: 37 / 4 / 48 / 13">
+            <img src="/images/rtv25-children-stories.webp" alt="Michelle kneels in the forest telling a story to a circle of children and parents" loading="lazy" />
+          </figure>
+          <div class="rvg-text rvg-gen" style="grid-area: 37 / 1 / 48 / 4">
+            <p class="rv-mid">There is a different rhythm to learning when generations gather, when knowledge passes from hand to hand and the young learn alongside their elders.</p>
+          </div>
+          <figure style="grid-area: 50 / 1 / 59 / 8">
+            <img src="/images/rtv25-gathered.webp" alt="People gathered under the big tent, weaving and talking together" loading="lazy" />
+          </figure>
+          <figure style="grid-area: 53 / 8 / 59 / 13">
+            <img src="/images/rtv25-loom.webp" alt="A wooden table loom with a colourful weave in progress, hands working the warp" loading="lazy" />
+          </figure>
+        </div>
       </article>
     </main>
 
